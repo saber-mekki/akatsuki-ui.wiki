@@ -52,8 +52,6 @@ A basic button component with different styles.
 ### More Components
 - **Menu**: A Menu component.
 
-For a full list of components and their usage, please refer to the
-[documentation](https://github.com/yourusername/akatsuki-ui/wiki).
 ## Customization
 You can customize the components using CSS or styled-components. Here's an example of
 customizing the Button component:
